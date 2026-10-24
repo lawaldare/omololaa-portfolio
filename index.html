@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omolola Akintunde — Product & UI/UX Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Omolola Akintunde, Junior Product Designer and UI/UX Designer creating thoughtful, intuitive digital experiences." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- 1. Load Tailwind CDN in <head> so styles & custom config apply immediately -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              serif: ['"Instrument Serif"', 'serif'],
+            },
+            colors: {
+              stone: {
+                50: '#FAF9F6',
+                100: '#F3F1ED',
+                200: '#E6E2DA',
+                800: '#292524',
+                900: '#1C1917',
+              },
+              accent: {
+                DEFAULT: '#C85A32',
+                light: '#F9EBE6',
+                dark: '#A34422',
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body class="antialiased selection:bg-accent selection:text-white">
+    <!-- Navigation -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-stone-200/70">
+      <div
+        class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+        <a
+          href="#"
+          class="text-xl font-bold tracking-tight flex items-center gap-2">
+          <span
+            class="w-8 h-8 rounded-full bg-stone-900 text-stone-50 flex items-center justify-center font-serif italic text-lg"
+            >O</span
+          >
+          <span>Omolola Akintunde</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+          <a href="#about" class="hover:text-stone-900 transition-colors"
+            >About</a
+          >
+          <a href="#work" class="hover:text-stone-900 transition-colors"
+            >Selected Work</a
+          >
+          <a href="#skills" class="hover:text-stone-900 transition-colors"
+            >Skills</a
+          >
+          <a href="#experience" class="hover:text-stone-900 transition-colors"
+            >Experience</a
+          >
+          <a
+            href="#contact"
+            class="px-4 py-2.5 rounded-full bg-stone-900 text-white hover:bg-accent transition-colors">
+            Let's Talk
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="menu-btn"
+          class="md:hidden p-2 text-stone-700 hover:text-stone-900"
+          aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Dropdown -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-stone-50 border-b border-stone-200 px-6 py-6 space-y-4">
+        <a
+          href="#about"
+          class="block text-base font-medium text-stone-700 hover:text-stone-900"
+          >About</a
+        >
+        <a
+          href="#work"
+          class="block text-base font-medium text-stone-700 hover:text-stone-900"
+          >Selected Work</a
+        >
+        <a
+          href="#skills"
+          class="block text-base font-medium text-stone-700 hover:text-stone-900"
+          >Skills</a
+        >
+        <a
+          href="#experience"
+          class="block text-base font-medium text-stone-700 hover:text-stone-900"
+          >Experience</a
+        >
+        <a
+          href="#contact"
+          class="inline-block mt-2 px-5 py-2.5 rounded-full bg-stone-900 text-white text-sm font-medium">
+          Let's Talk
+        </a>
+      </div>
+    </header>
+
+    <main class="pt-32 pb-20">
+      <!-- Hero Section -->
+      <section id="about" class="max-w-6xl mx-auto px-6 pt-8 pb-24 md:py-20">
+        <div class="flex flex-wrap items-center gap-3 mb-8">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-light text-accent text-xs font-semibold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+            Available for Product & UI/UX Design Roles
+          </div>
+          <div
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-stone-200/70 text-stone-700 text-xs font-medium">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-stone-500"></i>
+            Osogbo, Nigeria
+          </div>
+        </div>
+
+        <h1
+          class="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.08] max-w-4xl text-stone-900">
+          Crafting thoughtful,
+          <span class="font-serif italic font-normal text-accent"
+            >intuitive</span
+          >
+          digital experiences across web & mobile.
+        </h1>
+
+        <p
+          class="mt-8 text-lg md:text-xl text-stone-600 max-w-2xl leading-relaxed">
+          Hi, I’m
+          <strong class="text-stone-900 font-semibold"
+            >Omolola Akintunde</strong
+          >
+          — a certified Product and UI/UX Designer skilled in translating
+          complex user needs and product requirements into structured user
+          flows, scalable design systems, and high-fidelity interactive
+          prototypes in Figma.
+        </p>
+
+        <div class="mt-10 flex flex-wrap items-center gap-4">
+          <a
+            href="https://www.behance.net/akintunomolola"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-stone-900 text-white font-medium hover:bg-accent transition-colors">
+            <span>View Behance Portfolio</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+          <a
+            href="mailto:akintundeomolola53@gmail.com"
+            class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full border border-stone-300 bg-white text-stone-800 font-medium hover:border-stone-900 transition-colors">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>Get in Touch</span>
+          </a>
+        </div>
+
+        <!-- Quick Highlights Bar -->
+        <div
+          class="mt-20 pt-10 border-t border-stone-200 grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div>
+            <p
+              class="text-xs uppercase tracking-wider text-stone-500 font-semibold">
+              Design & AI Stack
+            </p>
+            <p class="mt-1 text-lg font-semibold text-stone-900">
+              Figma, Sketch & ChatGPT
+            </p>
+          </div>
+          <div>
+            <p
+              class="text-xs uppercase tracking-wider text-stone-500 font-semibold">
+              Core Focus
+            </p>
+            <p class="mt-1 text-lg font-semibold text-stone-900">
+              Web & Mobile Products
+            </p>
+          </div>
+          <div>
+            <p
+              class="text-xs uppercase tracking-wider text-stone-500 font-semibold">
+              Deliverables
+            </p>
+            <p class="mt-1 text-lg font-semibold text-stone-900">
+              Design Systems & Handoff
+            </p>
+          </div>
+          <div>
+            <p
+              class="text-xs uppercase tracking-wider text-stone-500 font-semibold">
+              Current Role
+            </p>
+            <p class="mt-1 text-lg font-semibold text-stone-900">
+              Bovielabs Digital
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Work / Case Studies -->
+      <section
+        id="work"
+        class="py-20 bg-stone-100/80 border-y border-stone-200/80">
+        <div class="max-w-6xl mx-auto px-6">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+              <span
+                class="text-xs font-semibold uppercase tracking-widest text-accent"
+                >Featured Case Studies</span
+              >
+              <h2 class="mt-2 text-3xl md:text-5xl font-bold tracking-tight">
+                Selected Product Experiences
+              </h2>
+            </div>
+            <a
+              href="https://www.behance.net/akintunomolola"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-semibold text-stone-900 hover:text-accent transition-colors">
+              <span>Explore full portfolio on Behance</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Project Cards Grid -->
+          <div class="grid md:grid-cols-2 gap-8">
+            <!-- Case Study 1: GetMeal -->
+            <article
+              class="bg-white rounded-3xl p-8 border border-stone-200/80 card-hover flex flex-col justify-between">
+              <div>
+                <!-- Interactive Visual Preview Header -->
+                <a
+                  href="https://www.behance.net/gallery/257076747/GetMeal-Meal-Discovery-Website-UIUX-Redesign"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="block w-full rounded-2xl bg-[#FFFDF7] border border-amber-200/80 p-6 mb-6 relative overflow-hidden group">
+                  <div class="flex justify-between items-center mb-5">
+                    <span
+                      class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1E7E34] text-white text-[11px] font-semibold">
+                      <i data-lucide="utensils" class="w-3 h-3"></i> Curated
+                      Culinary Suggestions
+                    </span>
+                    <span class="text-xs font-medium text-stone-400"
+                      >Oct 2026</span
+                    >
+                  </div>
+
+                  <!-- Mini UI Mockup inspired by GetMeal Screenshot -->
+                  <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <p
+                          class="text-xs font-bold tracking-tight text-[#1E7E34]">
+                          Get<span class="text-[#F95700]">Meal</span>
+                        </p>
+                        <h4
+                          class="text-xl font-extrabold text-stone-900 leading-snug mt-0.5">
+                          What are you craving today?
+                        </h4>
+                      </div>
+                      <span
+                        class="w-9 h-9 rounded-full bg-[#F95700] text-white flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+
+                    <!-- Pantry Engine Pill -->
+                    <div
+                      class="bg-white rounded-xl p-3 border border-stone-200/80 shadow-sm">
+                      <div
+                        class="flex items-center justify-between text-[11px] font-semibold text-[#1E7E34] mb-1.5">
+                        <span>PANTRY ENGINE — Cook with what you have</span>
+                        <span class="text-[#F95700]">14 matching meals</span>
+                      </div>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span
+                          class="px-2 py-0.5 rounded bg-stone-100 text-stone-700 text-[11px]"
+                          >Eggs ×</span
+                        >
+                        <span
+                          class="px-2 py-0.5 rounded bg-stone-100 text-stone-700 text-[11px]"
+                          >Tomatoes ×</span
+                        >
+                        <span
+                          class="px-2 py-0.5 rounded bg-stone-100 text-stone-700 text-[11px]"
+                          >Onion ×</span
+                        >
+                        <span
+                          class="ml-auto px-2.5 py-0.5 rounded bg-[#F95700] text-white text-[11px] font-medium"
+                          >Surprise Me</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="flex items-center justify-between text-[11px] text-stone-500 pt-1">
+                      <span
+                        ><strong class="text-stone-800">1,200+</strong> Verified
+                        Recipes</span
+                      >
+                      <span>•</span>
+                      <span
+                        ><strong class="text-[#1E7E34]">100%</strong> Homemade
+                        Curation</span
+                      >
+                      <span>•</span>
+                      <span
+                        ><strong class="text-[#F95700]">34</strong> Regional
+                        Traditions</span
+                      >
+                    </div>
+                  </div>
+                </a>
+
+                <!-- Tags -->
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >UX Research</span
+                  >
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >Wireframing</span
+                  >
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >UI & Visual Design</span
+                  >
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >Prototyping</span
+                  >
+                </div>
+
+                <h3 class="text-2xl font-bold text-stone-900">
+                  GetMeal — Meal Discovery Website UI/UX Redesign
+                </h3>
+                <p class="mt-3 text-stone-600 text-sm leading-relaxed">
+                  A modern meal discovery and recipe suggestion website designed
+                  to make finding what to cook easier, faster, and more
+                  enjoyable. Celebrates Nigerian cuisine alongside international
+                  dishes with intuitive navigation, an ingredient-based
+                  <strong>"Cook with what you have" Pantry Engine</strong>,
+                  category filtering, and a
+                  <strong>"Surprise Me"</strong> decision engine.
+                </p>
+
+                <!-- Key Highlights -->
+                <ul class="mt-4 space-y-1.5 text-xs text-stone-600">
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="check"
+                      class="w-3.5 h-3.5 text-accent shrink-0"></i>
+                    Ingredient-based meal search & personalized recipe discovery
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="check"
+                      class="w-3.5 h-3.5 text-accent shrink-0"></i>
+                    Curated Nigerian & global dish categories with saved
+                    favourites
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                class="mt-6 pt-5 border-t border-stone-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-stone-500"
+                  >Tools: Figma, ChatGPT</span
+                >
+                <a
+                  href="https://www.behance.net/gallery/257076747/GetMeal-Meal-Discovery-Website-UIUX-Redesign"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline">
+                  View on Behance
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Case Study 2: FindMyCoach / Fitness Professional Marketplace -->
+            <article
+              class="bg-white rounded-3xl p-8 border border-stone-200/80 card-hover flex flex-col justify-between">
+              <div>
+                <!-- Interactive Visual Preview Header -->
+                <a
+                  href="https://www.behance.net/gallery/255470255/Fitness-Professional-Marketplace"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="block w-full rounded-2xl bg-[#EEF2EE] border border-emerald-900/15 p-6 mb-6 relative overflow-hidden group">
+                  <div class="flex justify-between items-center mb-5">
+                    <span
+                      class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-[#1B3B2B] text-[11px] font-semibold shadow-sm">
+                      <span
+                        class="w-1.5 h-1.5 rounded-full bg-[#1B3B2B]"></span>
+                      Elevate Your Training
+                    </span>
+                    <span class="text-xs font-medium text-stone-500"
+                      >Sep 2026</span
+                    >
+                  </div>
+
+                  <!-- Mini UI Mockup inspired by FindMyCoach Screenshot -->
+                  <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <p
+                          class="text-xs font-bold tracking-tight text-[#1B3B2B]">
+                          FindMyCoach
+                        </p>
+                        <h4
+                          class="text-xl font-extrabold text-stone-900 leading-snug mt-0.5">
+                          Find the perfect coach for your next
+                          <span
+                            class="text-[#1B3B2B] font-serif italic font-normal"
+                            >breakthrough.</span
+                          >
+                        </h4>
+                      </div>
+                      <span
+                        class="w-9 h-9 rounded-full bg-[#1B3B2B] text-white flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+
+                    <!-- Search & Map Preview Bar -->
+                    <div
+                      class="bg-white rounded-xl p-3 border border-stone-200/80 shadow-sm">
+                      <div
+                        class="flex items-center justify-between text-[11px] text-stone-500 mb-2">
+                        <span class="inline-flex items-center gap-1"
+                          ><i data-lucide="search" class="w-3 h-3"></i>
+                          Specialty or Coach Name</span
+                        >
+                        <span
+                          class="inline-flex items-center gap-1 text-[#1B3B2B] font-semibold"
+                          ><i data-lucide="map-pin" class="w-3 h-3"></i> Map
+                          Exploration</span
+                        >
+                      </div>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span
+                          class="px-2 py-0.5 rounded bg-[#EEF2EE] text-[#1B3B2B] text-[11px] font-medium"
+                          >HIIT</span
+                        >
+                        <span
+                          class="px-2 py-0.5 rounded bg-[#EEF2EE] text-[#1B3B2B] text-[11px] font-medium"
+                          >Mobility & Yoga</span
+                        >
+                        <span
+                          class="px-2 py-0.5 rounded bg-[#EEF2EE] text-[#1B3B2B] text-[11px] font-medium"
+                          >Strength</span
+                        >
+                        <span
+                          class="px-2 py-0.5 rounded bg-[#EEF2EE] text-[#1B3B2B] text-[11px] font-medium"
+                          >Nutrition</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="flex items-center justify-between text-[11px] text-stone-600 pt-1">
+                      <span>✓ Verified Coach Profiles</span>
+                      <span>•</span>
+                      <span>✓ Reviews & Ratings</span>
+                      <span>•</span>
+                      <span>✓ Loading & Empty States</span>
+                    </div>
+                  </div>
+                </a>
+
+                <!-- Tags -->
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >Marketplace Web App</span
+                  >
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >Booking Experience</span
+                  >
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >Dashboard Design</span
+                  >
+                  <span
+                    class="text-xs px-2.5 py-1 rounded-md bg-stone-100 text-stone-700 font-medium"
+                    >Wireframe & UI</span
+                  >
+                </div>
+
+                <h3 class="text-2xl font-bold text-stone-900">
+                  FindMyCoach — Fitness Professional Marketplace
+                </h3>
+                <p class="mt-3 text-stone-600 text-sm leading-relaxed">
+                  Explores the client-side experience of a fitness professional
+                  marketplace designed to make discovering and connecting with
+                  the right coach simple and intuitive. Guides users from the
+                  discovery dashboard through search,
+                  <strong>interactive map exploration</strong>, categories, and
+                  detailed coach profiles.
+                </p>
+
+                <!-- Key Highlights -->
+                <ul class="mt-4 space-y-1.5 text-xs text-stone-600">
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="check"
+                      class="w-3.5 h-3.5 text-accent shrink-0"></i>
+                    Coach profiles with galleries, services offered, reviews &
+                    ratings
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="check"
+                      class="w-3.5 h-3.5 text-accent shrink-0"></i>
+                    Complete UI states including loading and no-results screens
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                class="mt-6 pt-5 border-t border-stone-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-stone-500"
+                  >Tools: Figma, Pinterest, ChatGPT</span
+                >
+                <a
+                  href="https://www.behance.net/gallery/255470255/Fitness-Professional-Marketplace"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline">
+                  View on Behance
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Capabilities -->
+      <section id="skills" class="py-24 max-w-6xl mx-auto px-6">
+        <div class="max-w-2xl mb-14">
+          <span
+            class="text-xs font-semibold uppercase tracking-widest text-accent"
+            >Capabilities</span
+          >
+          <h2 class="mt-2 text-3xl md:text-5xl font-bold tracking-tight">
+            How I Bring Products to Life
+          </h2>
+          <p class="mt-4 text-stone-600">
+            Combining structured UX research and usability thinking with
+            polished visual execution and developer-ready handoff.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Skill Pillar 1 -->
+          <div
+            class="bg-white p-7 rounded-3xl border border-stone-200/80 card-hover">
+            <div
+              class="w-11 h-11 rounded-2xl bg-accent-light text-accent flex items-center justify-center mb-6">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-stone-900 mb-3">
+              Product & UX Design
+            </h3>
+            <ul class="space-y-2.5 text-sm text-stone-600">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>UX
+                Research & Usability
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>User
+                Flows & Wireframing
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span
+                >Interactive Prototyping
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span
+                >Interaction Design
+              </li>
+            </ul>
+          </div>
+
+          <!-- Skill Pillar 2 -->
+          <div
+            class="bg-white p-7 rounded-3xl border border-stone-200/80 card-hover">
+            <div
+              class="w-11 h-11 rounded-2xl bg-accent-light text-accent flex items-center justify-center mb-6">
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-stone-900 mb-3">
+              Interface & Visual
+            </h3>
+            <ul class="space-y-2.5 text-sm text-stone-600">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Web &
+                Mobile App Design
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span
+                >Responsive UI Systems
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Empty &
+                Loading UI States
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span
+                >High-Fidelity Visual Design
+              </li>
+            </ul>
+          </div>
+
+          <!-- Skill Pillar 3 -->
+          <div
+            class="bg-white p-7 rounded-3xl border border-stone-200/80 card-hover">
+            <div
+              class="w-11 h-11 rounded-2xl bg-accent-light text-accent flex items-center justify-center mb-6">
+              <i data-lucide="git-branch-plus" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-stone-900 mb-3">
+              Collaboration & Delivery
+            </h3>
+            <ul class="space-y-2.5 text-sm text-stone-600">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span
+                >Developer Handoff
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Design
+                Iteration
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Client
+                Communication
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span
+                >Requirement Interpretation
+              </li>
+            </ul>
+          </div>
+
+          <!-- Skill Pillar 4 -->
+          <div
+            class="bg-white p-7 rounded-3xl border border-stone-200/80 card-hover">
+            <div
+              class="w-11 h-11 rounded-2xl bg-accent-light text-accent flex items-center justify-center mb-6">
+              <i data-lucide="pen-tool" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-stone-900 mb-3">
+              Tools & Workflow
+            </h3>
+            <ul class="space-y-2.5 text-sm text-stone-600">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Figma &
+                Sketch
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>ChatGPT
+                (UX Ideation & Copy)
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span
+                >Pinterest (Visual Direction)
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Google
+                Docs & Forms
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience & Education Section -->
+      <section
+        id="experience"
+        class="py-20 max-w-6xl mx-auto px-6 border-t border-stone-200">
+        <div class="grid lg:grid-cols-12 gap-12">
+          <!-- Work Experience Column -->
+          <div class="lg:col-span-7">
+            <span
+              class="text-xs font-semibold uppercase tracking-widest text-accent"
+              >Career Journey</span
+            >
+            <h2 class="mt-2 text-3xl font-bold tracking-tight mb-10">
+              Professional Experience
+            </h2>
+
+            <div
+              class="space-y-10 relative before:absolute before:inset-0 before:left-3 before:w-0.5 before:bg-stone-200">
+              <!-- Role 1 -->
+              <div class="relative pl-10">
+                <span
+                  class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-accent border-4 border-stone-50"></span>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3 class="text-xl font-bold text-stone-900">
+                    Junior Product Designer
+                  </h3>
+                  <span
+                    class="text-xs font-semibold px-3 py-1 rounded-full bg-accent-light text-accent"
+                    >May 2026 – Present</span
+                  >
+                </div>
+                <p class="text-sm font-medium text-stone-500 mt-0.5">
+                  Bovielabs Digital
+                </p>
+                <ul
+                  class="mt-4 space-y-2.5 text-sm text-stone-600 leading-relaxed list-disc list-inside">
+                  <li>
+                    Design user interfaces and experiences for mobile and
+                    web-based digital products in Figma, applying responsive
+                    design principles across formats.
+                  </li>
+                  <li>
+                    Translate product requirements into structured user flows,
+                    wireframes, and intuitive digital experiences through
+                    thoughtful product design.
+                  </li>
+                  <li>
+                    Create high-fidelity interfaces with reusable components and
+                    consistent visual design systems, refining designs through
+                    iterative feedback.
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Role 2 -->
+              <div class="relative pl-10">
+                <span
+                  class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-stone-900 border-4 border-stone-50"></span>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3 class="text-xl font-bold text-stone-900">
+                    Freelance UI/UX & Product Designer
+                  </h3>
+                  <span
+                    class="text-xs font-semibold px-3 py-1 rounded-full bg-stone-200 text-stone-700"
+                    >Jan 2024 – Present</span
+                  >
+                </div>
+                <p class="text-sm font-medium text-stone-500 mt-0.5">
+                  Freelance / Client Projects
+                </p>
+                <ul
+                  class="mt-4 space-y-2.5 text-sm text-stone-600 leading-relaxed list-disc list-inside">
+                  <li>
+                    Design responsive web applications and mobile product
+                    experiences based on client goals, requirements, and user
+                    needs.
+                  </li>
+                  <li>
+                    Translate product ideas into user flows, wireframes, design
+                    systems, interactive prototypes, and high-fidelity
+                    interfaces for clear presentation and developer handoff.
+                  </li>
+                  <li>
+                    Design key product experiences including authentication,
+                    onboarding, discovery, profiles, dashboards, and booking
+                    flows.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education & Certifications Column -->
+          <div class="lg:col-span-5">
+            <span
+              class="text-xs font-semibold uppercase tracking-widest text-accent"
+              >Academic & Training</span
+            >
+            <h2 class="mt-2 text-3xl font-bold tracking-tight mb-10">
+              Education & Certifications
+            </h2>
+
+            <div class="space-y-6">
+              <!-- Accredor Certification -->
+              <div
+                class="bg-white p-6 rounded-3xl border border-stone-200/80 card-hover">
+                <div
+                  class="flex items-center justify-between text-xs font-semibold text-accent uppercase tracking-wider mb-2">
+                  <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="award" class="w-4 h-4"></i>
+                    Professional Certification
+                  </span>
+                  <span>Sep 28, 2026</span>
+                </div>
+                <h3 class="text-lg font-bold text-stone-900">
+                  UI/UX Design Fundamentals
+                </h3>
+                <p class="text-sm text-stone-600 mt-1">
+                  Accredor Certification Authority
+                </p>
+                <div
+                  class="mt-4 pt-3 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-500">
+                  <span
+                    class="inline-flex items-center gap-1.5 font-medium text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">
+                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                    Passed • 83% Score
+                  </span>
+                  <span class="font-mono text-[11px] text-stone-400"
+                    >ID: VC-1790604112656-a07lw8</span
+                  >
+                </div>
+              </div>
+
+              <!-- Skill2Scale Digital -->
+              <div
+                class="bg-white p-6 rounded-3xl border border-stone-200/80 card-hover">
+                <div
+                  class="flex items-center justify-between text-xs font-semibold text-accent uppercase tracking-wider mb-2">
+                  <span>Design Specialization</span>
+                  <span>Jan 2026 – Apr 2026</span>
+                </div>
+                <h3 class="text-lg font-bold text-stone-900">
+                  UI/UX Design Training
+                </h3>
+                <p class="text-sm text-stone-600 mt-1">Skill2Scale Digital</p>
+              </div>
+
+              <!-- Bachelor's Degree -->
+              <div
+                class="bg-white p-6 rounded-3xl border border-stone-200/80 card-hover">
+                <div
+                  class="flex items-center justify-between text-xs font-semibold text-stone-500 uppercase tracking-wider mb-2">
+                  <span>Bachelor's Degree</span>
+                  <span>Feb 2017 – Apr 2027</span>
+                </div>
+                <h3 class="text-lg font-bold text-stone-900">BSc., Biology</h3>
+                <p class="text-sm text-stone-600 mt-1">
+                  National Open University of Nigeria
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action / Contact -->
+      <section id="contact" class="max-w-6xl mx-auto px-6 pt-12">
+        <div
+          class="bg-stone-900 text-stone-50 rounded-[2.5rem] p-10 md:p-16 relative overflow-hidden">
+          <div class="max-w-2xl relative z-10">
+            <span
+              class="text-xs uppercase tracking-widest text-accent font-semibold"
+              >What's Next?</span
+            >
+            <h2
+              class="mt-3 text-3xl md:text-5xl font-bold tracking-tight leading-tight">
+              Let’s build thoughtful digital products
+              <span class="font-serif italic font-normal text-amber-300"
+                >together.</span
+              >
+            </h2>
+            <p class="mt-4 text-stone-300 text-base md:text-lg">
+              Whether you have a new product idea, need a UI/UX overhaul, or are
+              looking for a collaborative Junior Product Designer to join your
+              team, I’d love to chat.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a
+                href="mailto:akintundeomolola53@gmail.com"
+                class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-accent text-white font-medium hover:bg-accent-dark transition-colors">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+                <span>akintundeomolola53@gmail.com</span>
+              </a>
+              <a
+                href="tel:+2347031044849"
+                class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-white/10 text-white font-medium hover:bg-white/20 transition-colors">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>+234 703 104 4849</span>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div
+              class="mt-10 pt-8 border-t border-white/10 flex flex-wrap items-center gap-6 text-sm text-stone-300">
+              <a
+                href="https://www.behance.net/akintunomolola"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 hover:text-white transition-colors">
+                <i data-lucide="globe" class="w-4 h-4 text-accent"></i>
+                <span>Behance Portfolio</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/search/results/all/?keywords=Omolola%20Akintunde"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 hover:text-white transition-colors">
+                <i data-lucide="linkedin" class="w-4 h-4 text-accent"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Decorative subtle glow -->
+          <div
+            class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-accent/25 blur-3xl pointer-events-none"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="max-w-6xl mx-auto px-6 py-8 border-t border-stone-200/80 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
+      <p>© <span id="year"></span> Omolola Akintunde. All rights reserved.</p>
+      <p>Designed with care & clarity.</p>
+    </footer>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
